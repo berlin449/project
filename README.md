@@ -17,7 +17,27 @@ Create a New App under the Django Admin project.
 Insert the necessary CSS and JavaScript files as external in order to use Bootstrap.
 
 ## Step 5:
-Create a HTML file and include the needed Bootstrap components.
+
+
+
+
+
+
+
+
+
+
+fhjkkfr8tjhfn yer7yjkhr iujkfdsn
+
+
+
+
+
+
+
+
+
+reate a HTML file and include the needed Bootstrap components.
 
 ## Step 6:
 Publish the website in the LocalHost.
